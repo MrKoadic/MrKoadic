@@ -2,13 +2,13 @@
 
 <img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="25%" alt="Animated developer at a computer">
 
-<p><em>Web &amp; software developer at <a href="https://koadic.dk">Koadic Developments</a></em></p>
+<p><em>Web &amp; software developer at <a href="https://anticipable.com/">Anticipable</a></em></p>
 
 You probably know me as **MrKoadic**. I'm from Denmark and mainly work with HTML, CSS and PHP. Currently learning more about backend development.
 
 [![GitHub followers](https://img.shields.io/github/followers/MrKoadic?label=Follow&style=social)](https://github.com/MrKoadic?tab=followers)
-[![Website](https://img.shields.io/badge/koadic.dk-46a2f1?style=flat-square&logo=googlechrome&logoColor=white)](https://koadic.dk)
-[![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=maildotru&logoColor=white)](mailto:acc@koadic.dk)
+[![Website](https://img.shields.io/badge/anticipable.dk-46a2f1?style=flat-square&logo=googlechrome&logoColor=white)](https://anticipable.dk)
+[![Email](https://img.shields.io/badge/Email-181717?style=flat-square&logo=maildotru&logoColor=white)](mailto:adam@anticipable.com)
 
 ### A little more about me
 
@@ -19,7 +19,7 @@ $mrkoadic = [
     'name'     => 'Adam Christiansen',
     'alias'    => 'MrKoadic',
     'location' => 'Denmark',
-    'work'     => 'Koadic Developments',
+    'work'     => 'Anticipable',
 
     'technologies' => [
         'frontend' => [
@@ -36,7 +36,7 @@ $mrkoadic = [
         'Database design',
     ],
 
-    'website' => 'https://koadic.dk',
+    'website' => 'https://Anticipable.com',
 ];
 ```
 
@@ -46,7 +46,7 @@ $mrkoadic = [
   <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github&amp;theme=dark&amp;perline=7" alt="HTML, CSS, JavaScript, PHP, MySQL, Git and GitHub" width="384">
 </p>
 
-A lot of my work lives in private repositories at **[Koadic Developments](https://github.com/Koadic-Developments)**.
+A lot of my work lives in private repositories at **[Anticipable](https://github.com/Anticipable)**.
 
 ---
 
